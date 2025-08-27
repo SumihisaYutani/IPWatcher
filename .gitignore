@@ -1,0 +1,23 @@
+# ログファイル
+*.log
+
+# 実行時生成ファイル
+last_ip.txt
+
+# ビルド出力
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
